@@ -1,0 +1,20 @@
+# Ignore compiled Python files
+*.pyc
+__pycache__/
+
+# Ignore log files
+*.log
+logs/
+
+# Ignore sensitive configuration files
+.env
+.venv
+venv
+
+# Ignore operating system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE-specific files
+.vscode/
+.idea/
